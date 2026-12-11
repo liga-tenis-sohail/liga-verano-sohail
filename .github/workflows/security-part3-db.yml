@@ -53,7 +53,7 @@ jobs:
           test "$(grep -c '^true$' /tmp/p3-concurrent-all.txt)" -eq 3
           test "$(grep -c '^false$' /tmp/p3-concurrent-all.txt)" -eq 17
       - name: Node de la aplicación
-        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '22'
       - name: Probar SheetJS oficial, sin secretos ni instalar paquetes
